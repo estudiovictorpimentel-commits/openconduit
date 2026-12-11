@@ -23,7 +23,7 @@
     "@fastify/jwt": "^10.2.2",
     "@fastify/multipart": "^9.0.0",
     "@fastify/rate-limit": "^10.2.0",
-    "@fastify/static": "^10.1.4",
+    "@fastify/static": "^10.1.12",
     "@openconduit/shared": "*",
     "@prisma/client": "^6.4.0",
     "bcrypt": "^6.0.0",
